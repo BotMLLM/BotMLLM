@@ -1,222 +1,189 @@
-## 🌟 Sobre o BotMLLM
+## # 🤖 BotMLLM
+### Your AI. Your Models. Your Control.
 
-O BotMLLM é um projeto independente de inteligência artificial que busca oferecer liberdade, flexibilidade e personalização na utilização de diferentes modelos de IA.
+<p align="center">
+  <strong>An Artificial Intelligence platform that gives you the freedom to choose, integrate, and customize your own AI models.</strong>
+</p>
 
-Seu objetivo é permitir que os usuários selecionem, configurem e integrem diferentes tecnologias de inteligência artificial em uma única plataforma.
+---
 
-✨ Vantagens
+## 🌟 About BotMLLM
 
-🧠 Liberdade para escolher seus próprios modelos.
+**BotMLLM** is an independent artificial intelligence project designed to provide freedom, flexibility, and customization when working with different AI models.
 
-🔌 Integração com APIs e provedores externos.
+Unlike platforms limited to a single model, BotMLLM aims to allow users to select, configure, and integrate their own artificial intelligence technologies.
 
-⚙️ Personalização de parâmetros e configurações.
+Our goal is to build a modern, expandable, and customizable AI platform.
 
-💻 Possibilidade de utilizar modelos locais.
+## ✨ Advantages
 
-☁️ Suporte planejado para modelos online.
+- 🧠 **Model Freedom:** Choose your own artificial intelligence models.
+- 🔌 **Integrations:** Connect different APIs and providers.
+- ⚙️ **Customization:** Configure models, parameters, and preferences.
+- 💻 **Local Models:** Possibility of running compatible models locally.
+- ☁️ **Online Models:** Integration with external AI providers.
+- 🔐 **Control:** Use your own credentials and configurations.
+- 🚀 **Expandability:** Architecture designed for future features.
+- 🧩 **Plugins:** Possibility of adding features and extensions.
+- 🎨 **Customizable Interface:** A modern and intuitive experience.
 
-🔐 Controle sobre suas próprias credenciais.
+## 🧠 Choose Your Own Models
 
-🧩 Possibilidade de plugins e extensões.
+One of BotMLLM's main goals is to give users the freedom to select the AI models they want to use.
 
-🚀 Arquitetura expansível.
+### Supported or Planned Technologies
 
-🎨 Interface moderna e personalizável.
+| Technology | Description |
+|---|---|
+| LLM | Large Language Models |
+| SLM | Small Language Models |
+| VLM | Vision Language Models |
+| GGUF | Local AI model format |
+| API | External service integrations |
+| Custom Models | Personalized AI models |
 
-📥 Instalação
+### Model Management Features
 
-1. Baixar o projeto
+- Add custom AI models.
+- Select your primary model.
+- Switch between different models.
+- Configure your own API Keys.
+- Configure custom endpoints.
+- Adjust generation parameters.
+- Manage connections.
+- Integrate compatible local AI servers.
 
-Você pode obter o código-fonte diretamente pelo GitHub.
+*Availability depends on implementation and compatibility with each model or provider.*
 
-git clone https://github.com/BotMLLM/BotMLLM.git
+## 🔌 Integrations
 
-Ou:
+BotMLLM aims to support different technologies:
 
-Acesse o repositório BotMLLM.
+- OpenAI-compatible APIs.
+- Local AI inference servers.
+- GGUF models.
+- External AI providers.
+- Plugin systems.
+- Custom integrations.
 
-Clique em Code.
+Our goal is to avoid mandatory dependence on a single provider.
 
-Selecione Download ZIP.
+## 🔒 Privacy and Security
 
-Extraia os arquivos no computador.
+Privacy is one of BotMLLM's core principles.
 
-2. Abrir o projeto
+- Control over your own settings.
+- Protection of credentials and API Keys.
+- Configurable integrations.
+- Transparency regarding external services.
+- Focus on data security.
 
-Entre na pasta do BotMLLM e consulte os arquivos de documentação.
+**Never share your API Keys publicly or include them directly in your source code.**
 
-A inicialização depende da plataforma e da versão disponibilizada pelo projeto.
+## 🛠️ Planned Features
 
-3. Configurar seus modelos
+- [ ] Intelligent AI Chat.
+- [ ] AI Model Selection.
+- [ ] Model Manager.
+- [ ] API Integrations.
+- [ ] Local Model Support.
+- [ ] Conversation History.
+- [ ] Plugin System.
+- [ ] Interface Customization.
+- [ ] Advanced Settings.
+- [ ] Provider Management.
+- [ ] LLM, SLM, and VLM Support.
 
-Após iniciar uma versão que ofereça o gerenciador de modelos:
+## 📥 Installation
 
-Acesse as configurações.
+### 1. Download the Project
 
-Entre na seção Models ou Model Manager.
+You can obtain the source code directly from GitHub.
 
-Selecione o tipo de integração desejado.
+```bash
+git clone https://github.com/YOUR-USERNAME/BotMLLM.git
+```
 
-Configure o provedor ou servidor compatível.
+Alternatively:
 
-Insira sua própria API Key, quando necessária.
+1. Open the BotMLLM repository.
+2. Click **Code**.
+3. Select **Download ZIP**.
+4. Extract the downloaded files to your computer.
 
-Salve as configurações.
+### 2. Open the Project
 
-Selecione o modelo que deseja utilizar.
+Navigate to the BotMLLM project directory and review the available documentation.
 
-4. Verificar a integração
+The startup procedure depends on the platform and version being distributed.
 
-Confira se:
+### 3. Configure Your AI Models
 
-O provedor está acessível.
+Once you have a version with the model manager available:
 
-O modelo é compatível.
+1. Open the application settings.
+2. Navigate to **Models** or **Model Manager**.
+3. Select your preferred integration type.
+4. Configure your compatible provider or server.
+5. Enter your own API Key, if required.
+6. Save your configuration.
+7. Select the model you want to use.
 
-As credenciais estão corretas.
+### 4. Verify Your Integration
 
-A conexão foi estabelecida.
+Make sure that:
 
-O modelo selecionado está disponível.
+- The provider is accessible.
+- The model is compatible.
+- Your credentials are correct.
+- The connection has been established.
+- The selected model is available.
 
-Observação: os comandos de inicialização, dependências e requisitos podem variar conforme a versão e a plataforma. Consulte a documentação específica antes de executar o projeto.
+> **Note:** Startup commands, dependencies, and system requirements may vary depending on the version and platform. Check the specific project documentation before running the application.
 
-🧠 Seleção de modelos
+## 📌 Third-Party Models
 
-O BotMLLM tem como proposta oferecer suporte a diferentes categorias de modelos.
+BotMLLM is an independent project.
 
-Tecnologia
+Third-party models, libraries, APIs, and technologies belong to their respective developers and owners.
 
-Descrição
+BotMLLM does not claim ownership of externally integrated models. Every integration must comply with its respective license and terms of use.
 
-LLM
+## 🚫 Protection Against Unauthorized Copying
 
-Modelos de linguagem
+**© 2026 BotMLLM — All Rights Reserved.**
 
-SLM
+The BotMLLM name, visual identity, and original project elements belong to their respective rights holders.
 
-Modelos compactos
+Without authorization, the following activities are prohibited:
 
-VLM
+- Copying and redistributing the original project.
+- Claiming authorship of BotMLLM.
+- Removing credits and ownership notices.
+- Publishing copies as official versions.
+- Commercializing the original project without authorization.
+- Using the BotMLLM identity to impersonate the official project.
 
-Modelos com visão
+Third-party libraries and components remain subject to their respective licenses.
 
-GGUF
+Publishing this repository on GitHub does not automatically grant permission to copy, modify, or redistribute the original code.
 
-Modelos locais compatíveis
+## 🎯 Our Vision
 
-API
+Build an AI platform where users have the freedom to choose their own technologies, integrate different models, and customize their experience.
 
-Integrações externas
+We don't want users to be limited to a single artificial intelligence model.
 
-Custom Models
+**We believe in freedom of choice.**
 
-Modelos personalizados
+---
 
-Recursos de gerenciamento
-
-Adicionar modelos personalizados.
-
-Selecionar o modelo principal.
-
-Alternar entre modelos.
-
-Configurar API Keys.
-
-Configurar endpoints.
-
-Definir parâmetros de geração.
-
-Gerenciar conexões.
-
-A disponibilidade depende da implementação de cada versão.
-
-🔌 Integrações
-
-O BotMLLM pretende oferecer integração com:
-
-APIs compatíveis com OpenAI.
-
-Servidores locais de inferência.
-
-Modelos GGUF.
-
-Provedores externos.
-
-Plugins e extensões.
-
-Integrações personalizadas.
-
-🔒 Privacidade e segurança
-
-Controle das próprias configurações.
-
-Proteção de credenciais.
-
-Transparência sobre serviços externos.
-
-Atenção à segurança dos dados.
-
-Nunca publique suas API Keys no GitHub.
-
-🛠️ Funcionalidades planejadas
-
-Chat inteligente.
-
-Seleção de modelos.
-
-Gerenciador de modelos.
-
-Integração com APIs.
-
-Suporte a modelos locais.
-
-Histórico de conversas.
-
-Sistema de plugins.
-
-Personalização da interface.
-
-Configurações avançadas.
-
-Gerenciamento de provedores.
-
-📌 Modelos de terceiros
-
-O BotMLLM é um projeto independente.
-
-Modelos, bibliotecas, APIs e tecnologias externas pertencem aos respectivos desenvolvedores e proprietários, respeitando suas licenças.
-
-🚫 Proteção contra cópias não autorizadas
-
-© 2026 BotMLLM — Todos os direitos reservados.
-
-O nome, a identidade visual e os elementos originais do BotMLLM são protegidos pelos direitos aplicáveis.
-
-Não é permitido, sem autorização:
-
-Copiar e redistribuir o projeto original.
-
-Reivindicar sua autoria.
-
-Remover créditos e avisos de propriedade.
-
-Publicar cópias como versões oficiais.
-
-Comercializar o projeto original sem autorização.
-
-Utilizar a identidade BotMLLM para se passar pelo projeto oficial.
-
-A publicação no GitHub não concede automaticamente autorização para copiar, modificar ou redistribuir o código.
-
-🎯 Nossa visão
-
-Construir uma plataforma de IA na qual o usuário tenha liberdade para escolher suas tecnologias, integrar diferentes modelos e personalizar sua experiência.
-
-Não fique limitado a uma única inteligência artificial.
-
-👋
+<p align="center">
+  <strong>🤖 BotMLLM</strong><br>
+  Your AI. Your Models. Your Control.
+  <br><br>
+  © 2026 BotMLLM. All Rights Reserved.
+</p>
 
 <!--
 **BotMLLM/BotMLLM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
